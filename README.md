@@ -57,6 +57,4 @@ EDA/
 
 ## Observações
 
-Este é um README provisório.
-
 Novos projetos e exercícios serão adicionados a este índice conforme o desenvolvimento das atividades acadêmicas.
